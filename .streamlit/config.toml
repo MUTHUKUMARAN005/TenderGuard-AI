@@ -1,0 +1,26 @@
+# TenderGuard AI — Streamlit deployment configuration
+# Safe to commit (no secrets). For secrets use .streamlit/secrets.toml
+# (gitignored) which this project does NOT require.
+
+[server]
+# Headless is required on servers / containers.
+headless = true
+# Standard Streamlit port; Streamlit Community Cloud and the Dockerfile both expose this.
+port = 8501
+# Bind to all interfaces so containers / cloud proxies can reach the app.
+address = "0.0.0.0"
+enableCORS = false
+enableXsrfProtection = true
+# Never auto-open a browser on a remote host.
+browserGatherUsageStats = false
+
+[browser]
+# Let the platform (e.g. Streamlit Community Cloud) set the external URL.
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#1f4e79"
+backgroundColor = "#f5f7fa"
+secondaryBackgroundColor = "#e9eef5"
+textColor = "#1a1a1a"
+font = "sans serif"

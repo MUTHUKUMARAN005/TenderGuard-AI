@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.code-workspace
+
+# Streamlit — NEVER commit secrets; config.toml is safe to commit
+.streamlit/secrets.toml
+
+# Data & models
+# The synthetic training dataset, demonstration fixtures and the trained
+# model ARE committed: they contain no private data and let the app run
+# out-of-the-box on any host (local, Docker, Streamlit Community Cloud).
+# Retrain any time with: python scripts/train_model.py
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/fixture_*.pdf
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/tender_amendments.csv
+data/training/*
+!data/training/.gitkeep
+!data/training/synthetic_raw.csv
+!data/training/annotation_template.csv
+
+# Trained artifacts (synthetic, not private) — committed so deploy loads instantly
+models/*
+!models/.gitkeep
+!models/best_model.joblib
+!models/metrics.json
+
+# Database — NEVER commit user data / history (may contain real inputs)
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+!database/.gitkeep
+
+# Reports (generated on demand)
+reports/*
+!reports/.gitkeep
+
+# Uploads / temp
+uploads/
+tmp/
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

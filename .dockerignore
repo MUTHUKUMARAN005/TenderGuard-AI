@@ -1,0 +1,41 @@
+# Exclude everything that should not be copied into the image build context.
+# NOTE: data/ and models/ are intentionally NOT ignored — the committed
+# synthetic dataset, fixtures and trained model must be copied in.
+
+# Python / venv
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Version control
+.git/
+.gitignore
+
+# Tests / caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Databases (never ship user data)
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Secrets (never ship)
+.streamlit/secrets.toml
+
+# Generated reports (recreated on demand)
+reports/*
+!reports/.gitkeep
+
+# Local uploads / temp
+uploads/
+tmp/
+temp/
+
+# OS
+.DS_Store
+Thumbs.db

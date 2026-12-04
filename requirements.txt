@@ -1,0 +1,25 @@
+# TenderGuard AI — final runtime + test dependencies (Phase 11)
+# Pinned for reproducible deployment (local, Docker, Streamlit Community Cloud).
+# Python 3.10+ (3.11 / 3.12 recommended).
+
+# --- Core application ---
+streamlit==1.40.2
+scikit-learn==1.5.2
+pypdf==5.1.0
+pandas==2.2.3
+numpy==1.26.4
+plotly==5.24.1
+joblib==1.4.2
+reportlab==4.2.2
+Pillow==11.3.0            # fixture generation + scanned-PDF demo (Phase 3)
+
+# --- Testing ---
+pytest==8.3.3
+
+# --- Optional (NOT required to run the app) ---
+# Local OCR for scanned PDFs. Install only if you need OCR; enable with the
+# "Use OCR" option. Requires the Tesseract binary on the host:
+#   pip install pytesseract pdf2image
+#   + system package: tesseract-ocr, poppler-utils
+# pytesseract==0.1.14
+# pdf2image==1.17.3

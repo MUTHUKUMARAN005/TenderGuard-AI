@@ -1,0 +1,1015 @@
+{
+  "model_version": "tgai-clf-v1",
+  "trained_at": "2026-12-04T05:47:38.735992+00:00",
+  "dataset": {
+    "path": "B:\\TenderGuard_AI\\TenderGuard_AI\\data\\processed\\tender_amendments.csv",
+    "total_rows": 700,
+    "train_rows": 440,
+    "val_rows": 120,
+    "test_rows": 140,
+    "train_tenders": 44,
+    "val_tenders": 12,
+    "test_tenders": 14,
+    "data_origin_counts": {
+      "synthetic": 700
+    },
+    "note": "Synthetic demonstration data \u2014 metrics describe synthetic-data performance only, NOT real-world procurement performance."
+  },
+  "models": {
+    "logistic_regression": {
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "Deadline Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 30
+          },
+          "Document Requirement Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Eligibility Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Financial Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Technical Specification Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Contract Condition Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Other Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "labels": [
+          "Deadline Change",
+          "Document Requirement Change",
+          "Eligibility Change",
+          "Financial Change",
+          "Technical Specification Change",
+          "Contract Condition Change",
+          "Other Change"
+        ]
+      },
+      "test": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "Deadline Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 40
+          },
+          "Document Requirement Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 30
+          },
+          "Eligibility Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Financial Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Technical Specification Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Contract Condition Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Other Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          }
+        },
+        "confusion_matrix": [
+          [
+            40,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10
+          ]
+        ],
+        "labels": [
+          "Deadline Change",
+          "Document Requirement Change",
+          "Eligibility Change",
+          "Financial Change",
+          "Technical Specification Change",
+          "Contract Condition Change",
+          "Other Change"
+        ]
+      }
+    },
+    "naive_bayes": {
+      "validation": {
+        "accuracy": 0.9833,
+        "macro_f1": 0.9795,
+        "weighted_f1": 0.9837,
+        "per_class": {
+          "Deadline Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 30
+          },
+          "Document Requirement Change": {
+            "precision": 0.8333,
+            "recall": 1.0,
+            "f1": 0.9091,
+            "support": 10
+          },
+          "Eligibility Change": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9474,
+            "support": 20
+          },
+          "Financial Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Technical Specification Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Contract Condition Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Other Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            18,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "labels": [
+          "Deadline Change",
+          "Document Requirement Change",
+          "Eligibility Change",
+          "Financial Change",
+          "Technical Specification Change",
+          "Contract Condition Change",
+          "Other Change"
+        ]
+      }
+    },
+    "linear_svm_calibrated": {
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "Deadline Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 30
+          },
+          "Document Requirement Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Eligibility Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Financial Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Technical Specification Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Contract Condition Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Other Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "labels": [
+          "Deadline Change",
+          "Document Requirement Change",
+          "Eligibility Change",
+          "Financial Change",
+          "Technical Specification Change",
+          "Contract Condition Change",
+          "Other Change"
+        ]
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+          "Deadline Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 30
+          },
+          "Document Requirement Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Eligibility Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Financial Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Technical Specification Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Contract Condition Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 10
+          },
+          "Other Change": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            30,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            20
+          ]
+        ],
+        "labels": [
+          "Deadline Change",
+          "Document Requirement Change",
+          "Eligibility Change",
+          "Financial Change",
+          "Technical Specification Change",
+          "Contract Condition Change",
+          "Other Change"
+        ]
+      }
+    }
+  },
+  "baseline": {
+    "validation": {
+      "accuracy": 0.6167,
+      "macro_f1": 0.6135,
+      "weighted_f1": 0.6227,
+      "per_class": {
+        "Deadline Change": {
+          "precision": 0.9524,
+          "recall": 0.6667,
+          "f1": 0.7843,
+          "support": 30
+        },
+        "Document Requirement Change": {
+          "precision": 0.4737,
+          "recall": 0.9,
+          "f1": 0.6207,
+          "support": 10
+        },
+        "Eligibility Change": {
+          "precision": 0.8824,
+          "recall": 0.75,
+          "f1": 0.8108,
+          "support": 20
+        },
+        "Financial Change": {
+          "precision": 1.0,
+          "recall": 0.9,
+          "f1": 0.9474,
+          "support": 10
+        },
+        "Technical Specification Change": {
+          "precision": 0.4667,
+          "recall": 0.7,
+          "f1": 0.56,
+          "support": 20
+        },
+        "Contract Condition Change": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "support": 10
+        },
+        "Other Change": {
+          "precision": 0.2273,
+          "recall": 0.25,
+          "f1": 0.2381,
+          "support": 20
+        }
+      },
+      "confusion_matrix": [
+        [
+          20,
+          0,
+          0,
+          0,
+          7,
+          0,
+          3
+        ],
+        [
+          1,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          15,
+          0,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          9,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          2,
+          4
+        ],
+        [
+          0,
+          8,
+          2,
+          0,
+          5,
+          0,
+          5
+        ]
+      ],
+      "labels": [
+        "Deadline Change",
+        "Document Requirement Change",
+        "Eligibility Change",
+        "Financial Change",
+        "Technical Specification Change",
+        "Contract Condition Change",
+        "Other Change"
+      ]
+    },
+    "test": {
+      "accuracy": 0.7429,
+      "macro_f1": 0.6706,
+      "weighted_f1": 0.7484,
+      "per_class": {
+        "Deadline Change": {
+          "precision": 0.8824,
+          "recall": 0.75,
+          "f1": 0.8108,
+          "support": 40
+        },
+        "Document Requirement Change": {
+          "precision": 0.8621,
+          "recall": 0.8333,
+          "f1": 0.8475,
+          "support": 30
+        },
+        "Eligibility Change": {
+          "precision": 0.7273,
+          "recall": 0.8,
+          "f1": 0.7619,
+          "support": 10
+        },
+        "Financial Change": {
+          "precision": 1.0,
+          "recall": 0.95,
+          "f1": 0.9744,
+          "support": 20
+        },
+        "Technical Specification Change": {
+          "precision": 0.5926,
+          "recall": 0.8,
+          "f1": 0.6809,
+          "support": 20
+        },
+        "Contract Condition Change": {
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.3333,
+          "support": 10
+        },
+        "Other Change": {
+          "precision": 0.2222,
+          "recall": 0.4,
+          "f1": 0.2857,
+          "support": 10
+        }
+      },
+      "confusion_matrix": [
+        [
+          30,
+          0,
+          0,
+          0,
+          7,
+          0,
+          3
+        ],
+        [
+          4,
+          25,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          8,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          19,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          16,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          2,
+          4
+        ],
+        [
+          0,
+          3,
+          3,
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "labels": [
+        "Deadline Change",
+        "Document Requirement Change",
+        "Eligibility Change",
+        "Financial Change",
+        "Technical Specification Change",
+        "Contract Condition Change",
+        "Other Change"
+      ]
+    }
+  },
+  "selected_model": "logistic_regression",
+  "test_metrics": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "weighted_f1": 1.0,
+    "per_class": {
+      "Deadline Change": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 40
+      },
+      "Document Requirement Change": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 30
+      },
+      "Eligibility Change": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "Financial Change": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 20
+      },
+      "Technical Specification Change": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 20
+      },
+      "Contract Condition Change": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      },
+      "Other Change": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10
+      }
+    },
+    "confusion_matrix": [
+      [
+        40,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        30,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ]
+    ],
+    "labels": [
+      "Deadline Change",
+      "Document Requirement Change",
+      "Eligibility Change",
+      "Financial Change",
+      "Technical Specification Change",
+      "Contract Condition Change",
+      "Other Change"
+    ]
+  }
+}

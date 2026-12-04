@@ -1,0 +1,4 @@
+tender_id,amendment_id,original_text,amended_text,change_category,source_url,data_origin,annotation_status
+EXAMPLE-TND-0001,EXAMPLE-AMD-0001,"The last date for submission of bids is 15-01-2026 up to 15:00 hours.","The last date for submission of bids is extended to 30-01-2026 up to 15:00 hours.","Deadline Change","https://example-portal.gov.in/tender/EXAMPLE-TND-0001","real","pending_review"
+EXAMPLE-TND-0001,EXAMPLE-AMD-0002,"The Earnest Money Deposit (EMD) is Rs. 1,00,000/-.","The Earnest Money Deposit (EMD) is revised to Rs. 2,50,000/-.","Financial Change","https://example-portal.gov.in/tender/EXAMPLE-TND-0001","real","pending_review"
+EXAMPLE-TND-0002,EXAMPLE-AMD-0003,"The bidder should have 3 years of experience in supply of submersible pumps.","The bidder should have 5 years of experience in supply of submersible pumps.","Eligibility Change","https://example-portal.gov.in/tender/EXAMPLE-TND-0002","real","pending_review"
